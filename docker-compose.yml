@@ -1,0 +1,16 @@
+
+version: "3.8"
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./db:/data
+    environment:
+      - DOCKER=1
+      - DB_PATH=/data/college_predictor.db
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"

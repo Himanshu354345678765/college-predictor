@@ -1,0 +1,43 @@
+college_id,name,state
+C001,Andhra University College of Engineering,AP
+C002,JNTU Kakinada,AP
+C003,Sri Venkateswara University College of Engineering,AP
+C004,Osmania University College of Engineering,TS
+C005,JNTU Hyderabad,TS
+C006,NIT Warangal,TS
+C007,IIT Bombay,MH
+C008,IIT Delhi,DL
+C009,IIIT Hyderabad,TS
+C010,NIT Trichy,TN
+C011,IIT Madras,TN
+C012,IIT Kharagpur,WB
+C013,NIT Surathkal,KA
+C014,IIT Roorkee,UK
+C015,IIIT Bangalore,KA
+C016,"University College of Engineering, Osmania (OUCE)",TS
+C017,College of Engineering Pune (COEP),MH
+C018,PSG College of Technology,TN
+C019,Anna University CEG,TN
+C020,Jadavpur University,WB
+
+# Additional AP colleges
+C021,Jawaharlal Nehru Technological University Anantapur (JNTUA),AP
+C022,University College of Engineering Vizianagaram (JNTUK-UCEV),AP
+C023,Aditya Engineering College,AP
+C024,Gayatri Vidya Parishad College of Engineering (GVP),AP
+C025,Anil Neerukonda Institute of Technology & Sciences (ANITS),AP
+C026,S R K R Engineering College,AP
+C027,R.V.R. & J.C. College of Engineering,AP
+C028,Koneru Lakshmaiah College of Engineering (KL University),AP
+C029,Velagapudi Ramakrishna Siddhartha Engineering College (VRSEC),AP
+C030,Prasad V Potluri Siddhartha Institute of Technology (PVPSIT),AP
+C031,Vasireddy Venkatadri Institute of Technology (VVIT),AP
+C032,SRM University Andhra Pradesh,AP
+C033,Vignan's Institute of Information Technology,AP
+C034,Vignan's Lara Institute of Technology & Science,AP
+C035,Vignan's Foundation for Science, Technology & Research (VFSTR),AP
+C036,Audisankara College of Engineering & Technology,AP
+C037,PACE Institute of Technology & Sciences,AP
+C038,Pragati Engineering College,AP
+C039,Godavari Institute of Engineering & Technology (GIET),AP
+C040,Vignan's Institute of Engineering for Women,AP

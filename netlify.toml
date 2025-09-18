@@ -1,0 +1,8 @@
+[build]
+  base = "frontend"
+  command = "npm install && npm run build"
+  publish = "frontend/build"
+
+[build.environment]
+  # Set this in Netlify UI to your backend URL after deployment, or override here.
+  # REACT_APP_API_BASE = "https://your-backend.example.com"
